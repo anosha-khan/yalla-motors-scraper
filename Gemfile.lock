@@ -1,0 +1,31 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    brotli (0.7.0)
+    csv (3.3.5)
+    json (2.13.2)
+    mini_portile2 (2.8.9)
+    nokogiri (1.15.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
+    racc (1.8.1)
+    rexml (3.4.1)
+    rubyzip (2.4.1)
+    selenium-webdriver (4.9.0)
+      rexml (~> 3.2, >= 3.2.5)
+      rubyzip (>= 1.2.2, < 3.0)
+      websocket (~> 1.0)
+    websocket (1.2.11)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  brotli
+  csv (~> 3.2)
+  json (~> 2.6)
+  nokogiri (~> 1.15)
+  selenium-webdriver
+
+BUNDLED WITH
+   2.1.4
